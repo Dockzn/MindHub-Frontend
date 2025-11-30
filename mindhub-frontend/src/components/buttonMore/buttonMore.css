@@ -1,0 +1,33 @@
+button{
+    margin: 0;
+    font-size: 0.875rem;
+    color: #ffffff;
+    background-color: #36d399e6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-weight: 500;
+    padding-block: .5rem;
+    padding-inline: 1rem;
+    gap: .5rem;
+    border: solid 1px #191919;
+    border-radius: 6px;
+    width: 100%;
+    margin-top: 4px;
+    pointer-events: auto;
+    position: relative;
+    z-index: 999;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: rgba(54, 211, 153, 0.801);
+}
+
+@media (width >= 40em){
+    button{
+        width: auto;
+        margin: 0;
+    }
+}

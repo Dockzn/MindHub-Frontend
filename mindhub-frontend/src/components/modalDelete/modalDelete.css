@@ -1,0 +1,60 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  inset: 0;
+}
+
+.modal-box {
+    background-color: #1f1f1f;
+    padding: 1.5rem;
+    border: solid 1px #333333;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 550px;
+    position: relative;
+}
+
+.titleDelete{
+    padding-bottom: 1rem;
+}
+
+.btn-cancel{
+    background-color: #1f1f1f;
+    cursor: pointer;
+    height: 40px;
+}
+
+.btn-cancel:hover{
+    background-color: #2E2E2E;
+}
+
+.button-delete{
+    background-color: #d02f2f;
+    cursor: pointer;
+    height: 40px;
+}
+
+.button-delete:hover{
+    background-color: rgba(208, 47, 47, 0.807);
+}
+
+.buttonsModal{
+    display: flex;
+    gap: .5rem;
+    justify-content: end;
+    padding-top: 1rem;
+}
+
+@media(width <= 80em){
+    .modal-box {
+        margin-inline: 1rem;
+    }
+}

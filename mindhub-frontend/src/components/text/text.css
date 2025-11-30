@@ -1,0 +1,50 @@
+.text{
+    margin: 0;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    margin-bottom: 4px;
+}
+
+.text-xs{
+    font-size: 0.75rem
+}
+
+.text-sm{
+    font-size: 0.875rem;
+}
+
+.text-md{
+    font-size: 1rem;
+}
+
+.text-lg{
+    font-size: 1.125rem;
+}
+
+.text-xl{
+    font-size: 1.25rem;
+}
+
+.text-2xl{
+    font-size: 1.875rem;
+}
+
+.text-primary{
+    color: #ebebeb;
+}
+
+.text-secondary{
+    color: #999999;
+}
+
+.text-bolder{
+    font-weight: 700;
+}
+
+
+.text-bold{
+    font-weight: 600;
+}
+
+.text-regular{
+    font-weight: 400;
+}

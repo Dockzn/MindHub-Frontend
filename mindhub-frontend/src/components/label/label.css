@@ -1,0 +1,36 @@
+.label{
+    display: flex;
+    border-radius: 1rem;
+    padding-block: 2px;
+    padding-inline: 10px;
+    width: fit-content;
+    height: fit-content;
+    border: 0.8px solid transparent;
+    text-align: center;
+    align-items: center;
+}
+
+.label-default{
+    background-color: #2e2e2e;
+}
+
+.label-default:hover{
+    background-color: hsla(0, 0%, 18%, 0.81);
+}
+
+
+.label-done{
+    background-color: #21c45d;
+}
+
+.label-done:hover{
+    background-color: hsla(158, 64%, 52%, 0.81);
+}
+
+.label-sucess{
+    background-color: #36d399;
+}
+
+.label-sucess:hover{
+    background-color: hsla(158, 64%, 52%, 0.815);
+}

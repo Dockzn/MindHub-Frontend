@@ -1,0 +1,21 @@
+.btn-delete{
+    background-color: #2e2e2e00 ;
+    display: flex;
+    align-items: center;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-weight: 500;
+    padding-block: .5rem;
+    padding-inline: 1rem;
+    width: fit-content;
+    border: solid 1px #19191900;
+    border-radius: 6px;
+
+    & svg{
+        color: #d02f2f;
+        cursor: pointer;
+    }
+}
+
+.btn-delete:hover{
+    background-color: #2E2E2E ;
+}

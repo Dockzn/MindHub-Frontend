@@ -1,0 +1,23 @@
+.textOfensiva{
+    display: flex;
+    align-items: center;
+    text-align: center;
+
+    & svg{
+        width: 16px;
+        height: 16px;
+        margin-right: .2rem;
+    }
+}
+
+.textOfensiva-secondary{
+    & svg {
+        color: #999999;
+    }
+}
+
+.textOfensiva-primary{
+    & svg {
+        color: #f56032;
+    }
+}

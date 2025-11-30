@@ -1,0 +1,21 @@
+.btn-edit{
+    background-color: #2e2e2e00 ;
+    display: flex;
+    align-items: center;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-weight: 500;
+    padding-block: .5rem;
+    padding-inline: 1rem;
+    width: fit-content;
+    border: solid 1px #19191900;
+    border-radius: 6px;
+
+    & svg{
+        color: #ebebeb;
+        cursor: pointer;
+    }
+}
+
+.btn-edit:hover{
+    background-color: #2E2E2E ;
+}

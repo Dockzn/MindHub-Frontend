@@ -1,0 +1,35 @@
+*{
+    box-sizing: border-box;
+}
+
+.table{  
+    border: solid 1px #333333;
+    border-radius: 8px;
+    width: 100%;
+    background-color: #1f1f1f;
+    margin-top: 1rem;
+}
+
+.titleTable{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+    place-items: center;
+    padding: 1rem;
+}
+
+.habito{
+    justify-self: start;
+}
+
+@media(width <= 40em){
+    .table{
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .titleTable{
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 600px;
+    }
+}

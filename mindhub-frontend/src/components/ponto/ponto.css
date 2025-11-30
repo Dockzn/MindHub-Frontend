@@ -1,0 +1,25 @@
+.ponto{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.ponto-verde{
+    background-color: #36d399;
+}
+
+.ponto-verdeClaro{
+    background-color: #21c45d;
+}
+
+.ponto-laranja{
+    background-color: #f56032;
+}
+
+.ponto-amarelo{
+    background-color: #f59f0a;
+}
+
+.ponto-vermelho{
+    background-color: #d02f2f;
+}

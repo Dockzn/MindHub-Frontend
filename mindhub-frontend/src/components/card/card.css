@@ -1,0 +1,57 @@
+.card{
+    padding: 1.5rem;
+    border: solid 1px #333333;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.card-default{
+    background-color: #1f1f1f;
+}
+
+.card-done{
+    background-color: #21c45d0d;    
+
+    & .top{
+        margin-bottom: 1.5rem;
+    }
+}
+
+.top{
+    display: flex;
+    justify-content: space-between;
+}
+
+.progress{
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.diasRestantes{
+    display: flex;
+    gap: .25rem;
+    flex-direction: row;
+
+    & svg{
+        color: #999999;
+        width: 12px;
+        height: 12px;
+        margin-top: .15rem;
+    }
+}
+
+.dataConclusao{
+    display: flex;
+    gap: .25rem;
+    flex-direction: row;
+    margin-top: 1rem;
+
+    & svg{
+        color: #999999;
+        width: 12px;
+        height: 12px;
+        margin-top: .15rem;
+    }
+}
+

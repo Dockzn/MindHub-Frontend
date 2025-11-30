@@ -1,0 +1,253 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  inset: 0;
+}
+
+.modal-top{
+    display: flex;
+    justify-content: space-between;
+
+    & svg{
+        color: #ebebeb;
+        height: 16px;
+        width: 16px;
+        cursor: pointer;
+    }
+}
+
+.modal-box {
+    background-color: #1f1f1f;
+    padding: 1.5rem;
+    border: solid 1px #333333;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 550px;
+    position: relative;
+    max-height: 80vh;  
+    overflow-y: auto; 
+    overflow-x: hidden; 
+}
+
+.modal-form{
+    padding-top: 1rem;
+}
+
+.obrigatorio{
+    display: flex;
+    gap: .25rem;
+
+    & span{
+        color: #d02f2f;
+    }
+}
+
+input, textarea, select{
+    background-color: #1f1f1f;
+    border: solid 1px #333333;
+    border-radius: 8px;
+    cursor: text;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 20px;
+    padding: .5rem;
+    width: 100%;
+    margin-top: .5rem;
+    margin-bottom: 1rem;
+    color: #999999;
+    resize: vertical;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+.selectWrap {
+    position: relative;
+    width: 100%;
+}
+
+.selectWrap::after {
+    content: "▾";
+    position: absolute;
+    right: 12px;
+    top: 45%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: #999999;
+}
+
+input:focus{
+    outline: 2px solid #36d399e6;
+}
+
+textarea:focus{
+    outline: 2px solid #36d399e6;
+}
+
+select:focus{
+    outline: 2px solid #36d399e6;
+}
+
+option:checked{
+    background-color:#333333;
+    border-radius: 8px;  
+}
+
+.btn-cancel{
+    background-color: #1f1f1f;
+    cursor: pointer;
+    height: 40px;
+}
+
+.btn-cancel:hover{
+    background-color: #2E2E2E;
+}
+
+.btn-submit{
+    background-color: #36d399e6;
+    cursor: pointer;
+    height: 40px;
+}
+
+.btn-submit:hover{
+    background-color: rgba(54, 211, 153, 0.79);
+}
+
+.buttonsModal{
+    display: flex;
+    gap: .5rem;
+    justify-content: end;
+}
+
+.coresHabito{
+    display: flex;
+    gap:.5rem;
+
+    & button{
+        height: 40px;
+        width: 40px;
+    }
+}
+
+.verde{
+    background-color: #36d399;
+    cursor: pointer;
+}
+
+.verde:hover{
+    background-color: #36d399;
+    border: solid 2px #e5e7eb;
+    border-radius: 8px;
+}
+
+.verde:focus{
+    border: solid 2px #e5e7eb;
+    border-radius: 8px;
+}
+
+.verdeClaro{
+    background-color: #21c45d;
+    cursor: pointer;
+}
+
+.verdeClaro:hover{
+    background-color: #21c45d;
+    border: solid 2px #e5e7eb;
+    border-radius: 8px;
+}
+
+.verdeClaro:focus{
+    border: solid 2px #e5e7eb;
+    border-radius: 8px;
+}
+
+.laranja{
+    background-color: #f56032;
+    cursor: pointer;
+}
+
+.laranja:hover{
+    background-color: #f56032;
+    border: solid 2px #e5e7eb;
+    border-radius: 8px;
+}
+
+.laranja:focus{
+    border: solid 2px #e5e7eb;
+    border-radius: 8px;
+}
+
+.amarelo{
+    background-color: #f59f0a;
+    cursor: pointer;
+}
+
+.amarelo:hover{
+    background-color: #f59f0a;
+    border: solid 2px #e5e7eb;
+    border-radius: 8px;
+}
+
+.amarelo:focus{
+    border: solid 2px #e5e7eb;
+    border-radius: 8px;
+}
+
+.vermelho{
+    background-color: #d02f2f;
+    cursor: pointer;
+}
+
+.vermelho:hover{
+    background-color: #d02f2f;
+    border: solid 2px #e5e7eb;
+    border-radius: 8px;
+}
+
+.vermelho:focus{
+    border: solid 2px #e5e7eb;
+    border-radius: 8px;
+}
+
+.diasSemana{
+    display: flex;
+    gap: .5rem;
+    text-align: center;
+    padding-block: .5rem;
+    margin-bottom: .5rem;
+
+    & .btn-dias{
+        width: 56px;
+        height: 36px;
+        background-color: #1f1f1f;
+        cursor: pointer;
+        height: 40px;
+    }
+
+    & .btn-dias:hover{
+        background-color: #2E2E2E;
+    }
+
+    & .btn-dias:focus{
+        background-color: #36d399;
+    }
+}
+
+@media(width <= 80em){
+    .modal-box {
+        margin-inline: 1rem;
+    }
+
+    .diasSemana{
+        overflow-x: auto;   
+    }
+}
