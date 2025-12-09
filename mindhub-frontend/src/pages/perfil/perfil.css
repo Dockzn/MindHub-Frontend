@@ -1,0 +1,435 @@
+/*Estlizações gerais*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #191919;
+  color: white;
+}
+
+
+.perfil-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 0 auto;
+  max-width: 95%;
+  padding: 2rem;
+}
+
+/*Estlizações do header e responsividade do header*/
+.header-container h1 {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+  font-weight: bold;
+  margin-bottom: 0.2rem;
+  color: #FFFFFF;
+}
+
+.header-container p {
+  color: #A3A3A3;
+  font-size: 1rem;
+}
+
+@media (max-width: 600px) {
+  .perfil-container {
+    padding: 1.5rem;
+  }
+
+  .header-container h1 {
+    font-size: 1.5rem;
+  }
+}
+
+/*Estlizações do card de perfil e responsividade*/
+.profile-card {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  margin-top: 2rem;
+  background: #FFFFFF08; 
+  border: 1px solid #FFFFFF0F; 
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  background: #28C96F;
+  color: #FFFFFF;
+}
+
+.profile-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.profile-card-name h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.profile-card-name p {
+  font-size: 0.95rem;
+  color: #A3A3A3;
+}
+
+.profile-card-badges {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.badge-level {
+  display: flex;
+  align-items: center;
+  padding: 0.35rem 0.7rem;
+  border-radius: 1rem;
+  gap: 4px;
+  background: #10B98126; 
+  border: 1px solid #10B98140; 
+  color: #34D399;
+}
+
+.badge-ofense {
+  display: flex;
+  align-items: center;
+  padding: 0.35rem 0.7rem;
+  border-radius: 1rem;
+  gap: 4px;
+  background: #FF572222; 
+  border: 1px solid #FF572240; 
+  color: #FF7043;
+}
+
+@media (max-width: 700px) {
+  .profile-card {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .profile-card-badges {
+    flex-wrap: wrap;
+  }
+}
+
+/*Estlizações do estatisticas do usuário e responsividade*/
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.stats-card {
+  position: relative;
+  border-radius: 12px;
+  padding: 1.4rem;
+  border: 1px solid #FFFFFF0F;
+  background: #FFFFFF08;
+}
+
+.stats-card h4 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: #A3A3A3;
+}
+
+.stats-card p:nth-of-type(1) {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #FFFFFF;
+}
+
+.stats-card p:nth-of-type(2) {
+  font-size: 0.9rem;
+  margin-top: 0.2rem;
+  color: #A3A3A3;
+}
+
+.stats-card span {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  opacity: 0.8;
+  color: #FFFFFF;
+}
+
+@media (max-width: 1000px) {
+  .stats-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .profile-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-card-badges {
+    justify-content: center;
+  }
+
+  .stats-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*Estlizações da parte de emblemas do usuário e responsividade*/
+.badges-container {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  border-radius: 12px;
+  width: 100%;
+  margin-top: 2rem;
+  gap: 1.2rem;
+  border: 1px solid #FFFFFF0F;
+  background: #FFFFFF08;
+}
+
+.badges-title > span {
+  font-size: 1.4rem;
+  color: #4ADE80;
+}
+
+.badges-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.3rem;
+  color: #EAEAEA;
+}
+
+.badges-container h3 {
+  display: flex;
+  align-items: center;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #EAEAEA;
+}
+
+.badges-list {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.badges-card {
+  padding: 1.2rem;
+  border-radius: 12px;
+  border: 1px solid #FFFFFF14; 
+  background: #FFFFFF08;
+  width: 100%;
+  max-width: 430px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+  opacity: 0.5;
+}
+
+.badge-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.badges-card span {
+  background: #FFFFFF12; 
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badges-card span svg {
+  color: #E0E0E0;
+}
+
+.badges-card h5 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #E0E0E0;
+}
+
+.badges-card p {
+  color: #B5B5B5;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .badges-list {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .badges-card {
+    max-width: 100%;
+  }
+}
+
+.badges-card.earned {
+  opacity: 1 !important;
+  background: #28C87033; 
+  border: 1px solid #28C87059; 
+}
+
+.badges-card.earned span {
+  background: #28C87059;
+}
+
+.badges-card.earned span svg {
+  color: #4ADE80;
+}
+
+.badges-card.disabled {
+  opacity: 0.45;
+}
+
+/*Estlizações da parte de trofeus do usuário e responsividade*/
+.trophy-container {
+  background: #FFFFFF08;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #FFFFFF0F;
+  width: 100%;
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.trophy-title > span {
+  color: #FFD700;
+  font-size: 1.4rem;
+}
+
+.trophy-title {
+  display: flex;
+  gap: 10px;
+  color: #EAEAEA;
+  font-size: 1.3rem;
+  align-items: center;
+}
+
+.trophy-container h3 {
+  font-size: 1.3rem;
+  color: #EAEAEA;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+
+.trophy-list {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.trophy-card {
+  padding: 1.2rem;
+  border-radius: 12px;
+  border: 1px solid #FFFFFF14;
+  background: #FFFFFF08;
+  width: 100%;
+  max-width: 430px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+  opacity: 0.5;
+}
+
+.trophy-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.trophy-card span {
+  background: #FFFFFF12;
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.trophy-card span svg {
+  color: #E0E0E0;
+}
+
+.trophy-card h5 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #E0E0E0;
+}
+
+.trophy-card p {
+  color: #B5B5B5;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .trophy-list {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .trophy-card {
+    max-width: 100%;
+  }
+}
+
+.trophy-card.earned {
+  align-items: flex-start;
+  opacity: 1 !important;
+  background: #403A12;
+  border: 1px solid #FFD700;
+  opacity: 0.45;
+}
+
+.trophy-card.earned span {
+  background: #8B7000;
+}
+
+.trophy-card.earned span svg {
+  color: #FFD700;
+}
+
+.trophy-card.disabled {
+  opacity: 0.45;
+}
+
+.trophy-card.earned .trophy-info p::after,
+.badges-card.earned .badge-info p::after {
+  content: "Conquistado";
+  display: flex;
+  flex-direction: column; 
+  align-items: flex-start; 
+  max-width: fit-content;
+  margin-top: 4px;
+  background: #28C87059;
+  color: #4ADE80;
+  border-radius: 12px;
+  padding: 3px 6px;
+}
