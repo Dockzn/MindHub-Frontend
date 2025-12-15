@@ -1,0 +1,157 @@
+/* overlay */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 10, 10, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+/* modal box */
+.modal {
+  width: 96%;
+  max-width: 760px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+  overflow: hidden;
+  padding: 16px;
+}
+
+/* header */
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.close-btn {
+  background: transparent;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+/* body */
+.modal-body {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 16px;
+  align-items: start;
+}
+
+/* small prototype image (optional) */
+.prototype-illustration {
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #f7f7f7;
+  padding: 8px;
+}
+
+/* form */
+.habit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.habit-form label {
+  font-size: 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.habit-form input[type="text"],
+.habit-form input[type="number"],
+.habit-form select,
+.habit-form textarea {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 0.95rem;
+}
+
+/* small inputs row */
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.small {
+  flex: 1;
+}
+
+/* weekdays */
+.weekdays span {
+  display: inline-block;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.days-list {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.day-btn {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: #fafafa;
+  cursor: pointer;
+}
+
+.day-btn.active {
+  background: #4c6ef5;
+  color: white;
+  border-color: rgba(76,110,245,0.9);
+}
+
+/* actions */
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.btn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn.secondary {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.btn.primary {
+  background: #4c6ef5;
+  color: white;
+}
+
+/* responsive */
+@media (max-width: 880px) {
+  .modal-body {
+    grid-template-columns: 1fr;
+  }
+
+  .prototype-illustration {
+    display: none;
+  }
+}

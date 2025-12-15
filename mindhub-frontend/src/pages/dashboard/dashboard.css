@@ -1,0 +1,58 @@
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  background: #0f0f0f;
+}
+
+/* Sidebar ocupa apenas sua largura */
+.dashboard-container > .sidebar {
+  width: 260px;
+  flex-shrink: 0;
+}
+
+/* Conteúdo */
+.dashboard-content {
+  color: white;
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+  background-color: #0f0f0f;
+}
+
+/* Header */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.btn-new-habit {
+  background-color: #4caf50;
+  padding: 10px 16px;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Cards de progresso */
+.progress-section {
+  display: grid;
+  width: 90%;
+  gap: 20px;
+  grid-template-columns: repeat(4, 1fr);
+  margin-bottom: 40px;
+}
+
+/* Seção de hábitos */
+.habits-section h2 {
+  margin-bottom: 16px;
+}
+
+.habits-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}

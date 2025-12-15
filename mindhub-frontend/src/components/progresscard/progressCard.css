@@ -1,0 +1,28 @@
+.progress-card {
+  background: #1c1c1c;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  width: 300px;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  transition: 0.2s ease;
+}
+
+.progress-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.progress-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #888888;
+}
+
+.progress-value {
+  font-size: 22px;
+  font-weight: bold;
+  color: #FFFFFF;
+}

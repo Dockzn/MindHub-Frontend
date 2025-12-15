@@ -1,0 +1,20 @@
+.habit-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.habit-form input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.habit-form button {
+  padding: 8px 12px;
+  border: none;
+  background: #4c72ff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}

@@ -1,0 +1,12 @@
+.layout {
+  display: flex;
+  height: 100vh;
+  background-color: #ffffff;
+}
+
+.content {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+  background-color: #f7f7f7;
+}

@@ -1,8 +1,9 @@
 import './App.css';
+import Dashboard from "./pages/dashboard/dashboard.js";
 
 function App() {
   return (
-    <div className="App"/>
+    <Dashboard/>
   );
 }
 
